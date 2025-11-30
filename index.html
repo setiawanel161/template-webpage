@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LuxeVoyage - Curated Luxury Travel</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <header class="main-header">
+        <div class="container header-container">
+            <div class="logo">LUXEVOYAGE</div>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="#home" class="active">Home</a></li>
+                    <li><a href="#destinations">Destinations</a></li>
+                    <li><a href="#categories">Categories</a></li>
+                    <li><a href="#trips">Trips</a></li>
+                    <li><a href="#account">Account</a></li>
+                </ul>
+            </nav>
+            <button class="mobile-menu-toggle" aria-label="Toggle Menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-section">
+        <div class="hero-bg-overlay"></div>
+        <div class="container hero-content">
+            <h1 class="hero-title">Travel, Curated to Perfection.</h1>
+            <p class="hero-subtitle">Discover bespoke journeys designed for refined explorers.</p>
+
+            <div class="search-bar glass-panel">
+                <div class="search-field">
+                    <label for="destination">Destination</label>
+                    <input type="text" id="destination" placeholder="Where to?">
+                </div>
+                <div class="divider"></div>
+                <div class="search-field">
+                    <label for="date">Date</label>
+                    <input type="text" id="date" placeholder="Add dates" onfocus="(this.type='date')" onblur="(this.type='text')">
+                </div>
+                <div class="divider"></div>
+                <div class="search-field">
+                    <label for="guests">Guests</label>
+                    <input type="number" id="guests" placeholder="Add guests" min="1">
+                </div>
+                <button class="search-btn" aria-label="Search">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+                </button>
+            </div>
+
+            <div class="hero-ctas">
+                <a href="#destinations" class="btn btn-primary">Explore Destinations</a>
+                <a href="#trips" class="btn btn-secondary">View Curated Trips</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Luxury Destination Highlights -->
+    <section id="destinations" class="section destinations-section">
+        <div class="container">
+            <h2 class="section-title">Curated Destinations</h2>
+            <div class="destinations-grid">
+                <!-- Card 1 -->
+                <article class="destination-card">
+                    <div class="card-image" style="background-image: url('https://images.unsplash.com/photo-1590523277543-a94d2e4eb00b?q=80&w=1000&auto=format&fit=crop');"></div>
+                    <div class="card-content">
+                        <h3>Santorini, Greece</h3>
+                        <p>Cliffside elegance overlooking the Aegean Sea.</p>
+                        <button class="btn-text">View Details</button>
+                    </div>
+                </article>
+                <!-- Card 2 -->
+                <article class="destination-card">
+                    <div class="card-image" style="background-image: url('https://images.unsplash.com/photo-1548574505-5e239809ee19?q=80&w=1000&auto=format&fit=crop');"></div>
+                    <div class="card-content">
+                        <h3>Kyoto, Japan</h3>
+                        <p>Timeless tradition meets serene modern luxury.</p>
+                        <button class="btn-text">View Details</button>
+                    </div>
+                </article>
+                <!-- Card 3 -->
+                <article class="destination-card">
+                    <div class="card-image" style="background-image: url('https://images.unsplash.com/photo-1533587851505-d119e13fa0d7?q=80&w=1000&auto=format&fit=crop');"></div>
+                    <div class="card-content">
+                        <h3>Amalfi Coast, Italy</h3>
+                        <p>A masterpiece of landscape and vertical towns.</p>
+                        <button class="btn-text">View Details</button>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Category Navigation -->
+    <section id="categories" class="section categories-section bg-ivory-light">
+        <div class="container">
+            <h2 class="section-title text-center">Travel by Category</h2>
+            <div class="categories-wrapper">
+                <div class="category-item">
+                    <div class="category-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path><polyline points="9 22 9 12 15 12 15 22"></polyline></svg>
+                    </div>
+                    <span>Luxury Retreats</span>
+                </div>
+                <div class="category-item">
+                    <div class="category-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18M5 21V7l8-4 8 4v14M8 21v-4h8v4"></path></svg>
+                    </div>
+                    <span>Cultural Elites</span>
+                </div>
+                <div class="category-item">
+                    <div class="category-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8h1a4 4 0 0 1 0 8h-1"></path><path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z"></path><line x1="6" y1="1" x2="6" y2="4"></line><line x1="10" y1="1" x2="10" y2="4"></line><line x1="14" y1="1" x2="14" y2="4"></line></svg>
+                    </div>
+                    <span>Fine Dining</span>
+                </div>
+                <div class="category-item">
+                    <div class="category-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><path d="M8 14s1.5 2 4 2 4-2 4-2"></path><line x1="9" y1="9" x2="9.01" y2="9"></line><line x1="15" y1="9" x2="15.01" y2="9"></line></svg>
+                    </div>
+                    <span>Nature Escapes</span>
+                </div>
+                <div class="category-item">
+                    <div class="category-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path><path d="M2 12h20"></path></svg>
+                    </div>
+                    <span>Private Cruises</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Personalized Recommendations -->
+    <section id="trips" class="section recommendations-section">
+        <div class="container recommendations-layout">
+            <div class="recommendations-text">
+                <h2 class="section-title">Trips Tailored For You</h2>
+                <p>Experience the world's most exclusive destinations, hand-picked based on your preferences.</p>
+                <a href="#" class="btn btn-secondary">See All Recommendations</a>
+            </div>
+            <div class="recommendations-slider">
+                <div class="rec-card">
+                    <div class="rec-image" style="background-image: url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=1000&auto=format&fit=crop');"></div>
+                    <div class="rec-content">
+                        <h4>Private Island, Maldives</h4>
+                        <span class="rec-detail">7 Days • Premium All-Inclusive</span>
+                    </div>
+                </div>
+                <!-- Duplicate for visual effect of slider, though we'll keep it static for HTML/CSS -->
+                 <div class="rec-card faded">
+                    <div class="rec-image" style="background-image: url('https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?q=80&w=1000&auto=format&fit=crop');"></div>
+                    <div class="rec-content">
+                        <h4>Safari Lodge, Kenya</h4>
+                        <span class="rec-detail">5 Days • Luxury Safari</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="section testimonials-section bg-ivory-light">
+        <div class="container">
+            <h2 class="section-title text-center">Guest Experiences</h2>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="user-avatar" style="background-color: #d4c4a8;">EJ</div>
+                    <div class="testimonial-content">
+                        <h4>Eleanor James</h4>
+                        <div class="rating">★★★★★</div>
+                        <p class="review-text">"An absolute dream. Every detail was taken care of, allowing us to simply exist in the moment."</p>
+                    </div>
+                </div>
+                <div class="gold-divider-vertical"></div>
+                <div class="testimonial-card">
+                    <div class="user-avatar" style="background-color: #a8b8d4;">MR</div>
+                    <div class="testimonial-content">
+                        <h4>Marcus Reed</h4>
+                        <div class="rating">★★★★★</div>
+                        <p class="review-text">"The curation was impeccable. We discovered places we would never have found on our own."</p>
+                    </div>
+                </div>
+                <div class="gold-divider-vertical"></div>
+                <div class="testimonial-card">
+                    <div class="user-avatar" style="background-color: #d4a8a8;">SL</div>
+                    <div class="testimonial-content">
+                        <h4>Sarah Liu</h4>
+                        <div class="rating">★★★★★</div>
+                        <p class="review-text">"Futuristic efficiency met with old-world charm. The booking process was seamless."</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="container footer-grid">
+            <div class="footer-col">
+                <h5>About LuxeVoyage</h5>
+                <ul class="footer-links">
+                    <li><a href="#">Our Story</a></li>
+                    <li><a href="#">Careers</a></li>
+                    <li><a href="#">Press</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h5>Support</h5>
+                <ul class="footer-links">
+                    <li><a href="#">Concierge</a></li>
+                    <li><a href="#">Contact Us</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h5>Follow Us</h5>
+                <div class="social-links">
+                    <a href="#">Instagram</a>
+                    <a href="#">Twitter</a>
+                    <a href="#">LinkedIn</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom container">
+            <div class="footer-divider"></div>
+            <p>&copy; 2024 LuxeVoyage. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
